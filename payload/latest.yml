@@ -1,0 +1,12 @@
+version: 1.10.0
+files:
+  - url: Blink-Setup.exe
+    sha512: 3qpsOr9SdhdLdUx6fNlPD1ezaas9346l9YZHVh+E6RBuD8SyTj2xMLY9IauBvFvSOJ7IHuGVRRlotb2MdHW55A==
+    size: 106192956
+path: Blink-Setup.exe
+sha512: 3qpsOr9SdhdLdUx6fNlPD1ezaas9346l9YZHVh+E6RBuD8SyTj2xMLY9IauBvFvSOJ7IHuGVRRlotb2MdHW55A==
+releaseNotes: |
+  В «Моей странице» и чужих профилях появилась вкладка «Награды».
+  Четыре серии наград получили ступени, прогресс и плавную анимацию рамок.
+  Добавлены четыре секретные мифические награды.
+releaseDate: '2026-11-28T19:34:42.903Z'
